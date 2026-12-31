@@ -1,6 +1,6 @@
 module brski
 
-go 1.21.3
+go 1.25.0
 
 require github.com/gdamore/tcell/v2 v2.7.0
 
@@ -11,5 +11,5 @@ require (
 	github.com/rivo/uniseg v0.4.3 // indirect
 	golang.org/x/sys v0.15.0 // indirect
 	golang.org/x/term v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
